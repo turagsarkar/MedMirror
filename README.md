@@ -2,17 +2,17 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24682558.svg)](https://doi.org/10.5281/zenodo.24682558)
 
-Code for the paper **"MedMirror: Hidden data problems in the MedMNIST benchmark and their effect on reported
-results"** by Md Abdullah Turag Sarkar, Abdullah An Nafi and Shahriar Fahim.
+Code for the paper **"Data quality problems in a medical image classification benchmark and their effect on
+accuracy"** by Md Abdullah Turag Sarkar, Abdullah An Nafi and Shahriar Fahim.
 
-We checked all 18 MedMNIST datasets for data problems, proved each one, measured how much each problem changes
-the score of a trained model, and built a cleaned version of the 2D datasets (MedMNIST-Clean).
+We examined all 18 MedMNIST datasets for data quality problems, measured how selected problems relate to the
+accuracy of trained models, and built MedMNIST-Clean, a version of the 2D datasets with selected images removed.
 
 ## Notebooks
 
 | Notebook | What it does | Hardware | Time |
 |---|---|---|---|
-| `1_data_checks.ipynb` | Checks E1-E8 with proof, and a repeat at 128 x 128 (E9) | CPU | about 1 hour |
+| `1_data_checks.ipynb` | Data checks E1-E8, and a repeat of the copy checks at 128 x 128 (E9) | CPU | about 1 hour |
 | `2_training_effects.ipynb` | Training experiments T1-T4 (ResNet-18, five seeds) | one T4 GPU | about 4 hours |
 | `3_medmnist_clean.ipynb` | MedMNIST-Clean: cleaning, check, ResNet-18 and ResNet-50 benchmark | one T4 GPU | about 8-10 hours |
 
@@ -21,13 +21,13 @@ analysis and saves its figures and tables. Every notebook has a `QUICK` setting 
 
 | Paper | Notebook | Output |
 |---|---|---|
-| Files changed after publication | 1 | `E1_*` |
+| Files changed between releases 2.1 and 3.0 | 1 | `E1_*` |
 | Identical images | 1 | `E2_*` |
 | Near-identical images | 1 | `E3_*` |
-| Constant guess | 1 | `E4_*` |
+| Constant prediction | 1 | `E4_*` |
 | Left and right organs | 1 | `E5_*` |
-| Class mix | 1 | `E6_*` |
-| Split shift | 1 | `E7_*` |
+| Class distributions | 1 | `E6_*` |
+| Split differences | 1 | `E7_*` |
 | Blank images | 1 | `E8_*` |
 | Checks at 128 x 128 | 1 | `E9_*` |
 | Leakage, flips, validation-test gap, changed test set | 2 | `T1_*`, `T2_*`, `T3_*` |
@@ -51,14 +51,14 @@ jupyter notebook notebooks/
 All data are the public MedMNIST files on Zenodo: release 2.1 (doi:10.5281/zenodo.6496656), the release behind
 the published MedMNIST v2 results, and the current release 3.0 (doi:10.5281/zenodo.10519652). This repository
 contains no images. The lists of affected images give the split and the position of each image in the official
-files, and notebook 3 rebuilds MedMNIST-Clean from the official files.
+files (zero-based), and notebook 3 rebuilds MedMNIST-Clean from the official files.
 
 ## Citation
 
 Paper: citation will be added after publication. Code and results:
 
 ```
-Sarkar, M. A. T., Nafi, A. A., & Fahim, S. (2026). MedMirror: code and results (v1.0). Zenodo.
+Sarkar, M. A. T. (2026). turagsarkar/MedMirror: MedMirror v1.0. Zenodo.
 https://doi.org/10.5281/zenodo.24682558
 ```
 
