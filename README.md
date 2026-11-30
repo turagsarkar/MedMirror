@@ -1,5 +1,7 @@
 # MedMirror
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24682558.svg)](https://doi.org/10.5281/zenodo.24682558)
+
 Code for the paper **"MedMirror: Hidden data problems in the MedMNIST benchmark and their effect on reported
 results"** by Md Abdullah Turag Sarkar, Abdullah An Nafi and Shahriar Fahim.
 
@@ -53,8 +55,11 @@ files, and notebook 3 rebuilds MedMNIST-Clean from the official files.
 
 ## Citation
 
+Paper: citation will be added after publication. Code and results:
+
 ```
-[Citation will be added after publication.]
+Sarkar, M. A. T., Nafi, A. A., & Fahim, S. (2026). MedMirror: code and results (v1.0). Zenodo.
+https://doi.org/10.5281/zenodo.24682558
 ```
 
 ## License
