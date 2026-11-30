@@ -1,0 +1,16 @@
+dataset,split,release 2.1,now,removed,completely black
+vesselmnist3d,train,1335,1335,0,0
+vesselmnist3d,val,192,191,1,1
+vesselmnist3d,test,382,382,0,0
+organsmnist,train,13940,13932,8,8
+organsmnist,val,2452,2452,0,0
+organsmnist,test,8829,8827,2,2
+organmnist3d,train,972,971,1,1
+organmnist3d,val,161,161,0,0
+organmnist3d,test,610,610,0,0
+organcmnist,train,13000,12975,25,25
+organcmnist,val,2392,2392,0,0
+organcmnist,test,8268,8216,52,52
+organamnist,train,34581,34561,20,20
+organamnist,val,6491,6491,0,0
+organamnist,test,17778,17778,0,0

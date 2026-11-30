@@ -1,0 +1,5 @@
+dataset,exact val copies,val twins,test twins
+octmnist,1349,2340,0
+breastmnist,0,17,27
+organamnist,0,0,0
+organcmnist,0,0,0

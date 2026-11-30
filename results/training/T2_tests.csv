@@ -1,0 +1,13 @@
+dataset,compare,measure,difference,p
+organcmnist,up-down flip vs no flip,test,-10.09,2.5e-06
+organcmnist,up-down flip vs no flip,paired_organs,-19.64,6.1e-08
+organcmnist,up-down flip vs no flip,left_right_mixups,17.81,2e-07
+organcmnist,flip + label swap vs no flip,test,-0.55,0.14
+organcmnist,flip + label swap vs no flip,paired_organs,1.71,0.0064
+organcmnist,flip + label swap vs no flip,left_right_mixups,-1.38,0.018
+organamnist,up-down flip vs no flip,test,-14.16,4.2e-06
+organamnist,up-down flip vs no flip,paired_organs,-25.08,2.6e-07
+organamnist,up-down flip vs no flip,left_right_mixups,22.44,7.7e-07
+organamnist,flip + label swap vs no flip,test,-0.39,0.041
+organamnist,flip + label swap vs no flip,paired_organs,0.53,0.062
+organamnist,flip + label swap vs no flip,left_right_mixups,-0.9,0.0016

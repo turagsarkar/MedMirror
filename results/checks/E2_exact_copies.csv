@@ -1,0 +1,13 @@
+dataset,groups,groups with >1 label,train repeats,val repeats,test repeats,val copies of train,different label,test copies of train,different label 
+pathmnist,0,0,0,0,0,0,0,0,0
+chestmnist,25,11,16,5,2,2,0,0,0
+dermamnist,2,0,1,1,0,0,0,0,0
+octmnist,7117,269,6425,107,25,1349,45,0,0
+pneumoniamnist,27,0,18,0,3,8,0,0,0
+retinamnist,0,0,0,0,0,0,0,0,0
+breastmnist,1,1,0,0,0,0,0,1,1
+bloodmnist,17,1,8,0,0,3,0,5,1
+tissuemnist,0,0,0,0,0,0,0,0,0
+organamnist,0,0,0,0,0,0,0,0,0
+organcmnist,0,0,0,0,0,0,0,0,0
+organsmnist,0,0,0,0,0,0,0,0,0

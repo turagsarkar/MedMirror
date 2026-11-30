@@ -1,0 +1,9 @@
+medmnist>=3.0.2
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+pillow
+torch
+torchvision

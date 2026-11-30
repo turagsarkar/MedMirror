@@ -1,0 +1,13 @@
+dataset,organ,test images,no flip,flip 1 (up-down / axis 0),flip 2 (left-right / axis 1),flip 3 (axis 2)
+organamnist,femur,1577,83.6,15.9,81.4,
+organamnist,kidney,4029,67.5,40.5,54.2,
+organamnist,lung,3560,99.7,0.8,99.5,
+organcmnist,femur,852,75.1,23.9,50.6,
+organcmnist,kidney,1462,67.8,35.6,45.3,
+organcmnist,lung,1106,97.9,5.5,79.7,
+organsmnist,femur,884,47.5,49.4,50.0,
+organsmnist,kidney,1397,52.0,50.6,48.5,
+organsmnist,lung,836,71.2,71.8,45.9,
+organmnist3d,kidney,137,78.8,24.1,75.9,50.4
+organmnist3d,femur,130,90.8,13.1,81.5,69.2
+organmnist3d,lung,42,100.0,0.0,100.0,97.6

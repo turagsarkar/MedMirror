@@ -1,0 +1,18 @@
+dataset,val gap (points),val p,test gap (points),test p
+octmnist,0.0,1.0,22.2,5.7e-147
+pneumoniamnist,0.0,1.0,11.7,8.6e-10
+fracturemnist3d,5.3,0.5,8.6,0.056
+pathmnist,0.0,1.0,8.2,7.3e-274
+nodulemnist3d,0.0,1.0,4.8,0.092
+retinamnist,4.3,0.8,3.9,0.53
+organamnist,4.6,2.6e-61,1.5,6.7e-09
+adrenalmnist3d,0.6,0.98,1.4,0.67
+organsmnist,5.5,7e-68,1.3,6.3e-05
+organmnist3d,4.1,0.063,1.3,0.98
+organcmnist,6.8,7e-71,1.2,0.00014
+synapsemnist3d,0.2,1.0,0.1,1.0
+dermamnist,0.1,1.0,0.1,1.0
+tissuemnist,0.0,1.0,0.0,1.0
+bloodmnist,0.0,1.0,0.0,1.0
+breastmnist,0.0,1.0,0.0,1.0
+vesselmnist3d,0.3,1.0,0.0,1.0

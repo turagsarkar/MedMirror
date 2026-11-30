@@ -1,0 +1,15 @@
+,,,val,val,test_original,test_original,test_clean,test_clean
+,,,mean,std,mean,std,mean,std
+dataset,model,train_on,,,,,,
+breastmnist,resnet18,clean,85.38,2.03,82.91,2.96,79.13,3.79
+breastmnist,resnet18,original,91.03,0.0,86.54,1.11,84.06,1.0
+breastmnist,resnet50,clean,83.63,1.01,81.41,1.28,77.1,1.81
+breastmnist,resnet50,original,87.18,2.56,82.05,1.92,77.39,2.61
+octmnist,resnet18,clean,93.51,0.18,75.9,0.62,75.9,0.62
+octmnist,resnet18,original,94.12,0.12,75.87,0.49,75.87,0.49
+octmnist,resnet50,clean,93.04,0.13,76.17,1.61,76.17,1.61
+octmnist,resnet50,original,93.86,0.2,75.63,0.96,75.63,0.96
+organcmnist,resnet18,clean,97.9,0.28,90.93,0.52,90.95,0.51
+organcmnist,resnet18,original,97.9,0.28,90.93,0.52,90.95,0.51
+organcmnist,resnet50,clean,97.72,0.39,90.34,0.6,90.35,0.6
+organcmnist,resnet50,original,97.72,0.39,90.34,0.6,90.35,0.6

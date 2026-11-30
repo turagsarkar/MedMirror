@@ -1,0 +1,19 @@
+dataset,guess,accuracy,AUC,published at or below,published
+pathmnist,colorectal adenocarcinoma epithelium,17.17,0.5,0,7
+chestmnist,no finding,94.74,0.5,5,7
+dermamnist,melanocytic nevi,66.88,0.5,0,7
+octmnist,normal,25.0,0.5,0,7
+pneumoniamnist,pneumonia,62.5,0.5,0,7
+retinamnist,0,43.5,0.5,0,7
+breastmnist,"normal, benign",73.08,0.5,0,7
+bloodmnist,neutrophil,19.47,0.5,0,7
+tissuemnist,"Collecting Duct, Connecting Tubule",32.07,0.5,0,7
+organamnist,liver,18.48,0.5,0,7
+organcmnist,liver,22.33,0.5,0,7
+organsmnist,liver,23.54,0.5,0,7
+organmnist3d,kidney-right,11.15,0.5,0,8
+nodulemnist3d,benign,79.35,0.5,0,8
+adrenalmnist3d,normal,76.85,0.5,6,8
+fracturemnist3d,buckle rib fracture,37.5,0.5,0,8
+vesselmnist3d,vessel,88.74,0.5,4,8
+synapsemnist3d,excitatory synapse,73.01,0.5,5,8

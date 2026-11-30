@@ -1,0 +1,13 @@
+dataset,blank left,conflicts left,twins left,md5
+pathmnist,0,0,0,53140e212613aa39ffb94f4e08bc5f5c
+chestmnist,0,0,0,acb04647a3b708f2c384157c6b0462fa
+dermamnist,0,0,0,6878e853251dc878346a128098101f8a
+octmnist,0,0,0,134ac21434ceb88165d342ef9a8dece6
+pneumoniamnist,0,0,0,885033a47654a91c1460c99361920c0e
+retinamnist,0,0,0,a937387e0e797d9128bccc46ecdf5d06
+breastmnist,0,0,0,34496c42d6875a05d22e33323a8dccba
+bloodmnist,0,0,0,93cefe1e74917e4b4b6f55da95a539a6
+tissuemnist,0,0,0,986357635aabd74c859f48991d043e8b
+organamnist,0,0,0,202101e8fb79db1fc5440c2ba0e80a87
+organcmnist,0,0,0,a7dfaacc1ade9ac3cf9b6037c43a1789
+organsmnist,0,0,0,36a2e0ec7d50177f61d095bc6c92a2f6

@@ -1,0 +1,9 @@
+dataset,train vs val,train vs test,train vs train (control)
+organamnist,0.949,0.914,0.497
+organcmnist,0.9,0.842,0.5
+organsmnist,0.889,0.857,0.494
+octmnist,0.51,0.806,0.5
+pneumoniamnist,0.516,0.636,0.493
+pathmnist,0.485,0.937,0.498
+bloodmnist,0.487,0.496,0.51
+dermamnist,0.527,0.507,0.506
